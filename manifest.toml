@@ -1,0 +1,5 @@
+[package]
+name = "tricti-git2"
+version = "0.0.0"
+license = "MIT"
+description = "This is a wrapper of the lib-git2 C library"
